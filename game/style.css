@@ -1,0 +1,26 @@
+/* Sayap Pagi page shell: one full-bleed canvas, dawn-dark backdrop, no external assets. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #101c26;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+#stage {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 0;
+}
+#sky {
+  display: block;
+  width: min(100vw, calc(100vh * 1.6));
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  background: #f7c873;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  cursor: crosshair;
+  touch-action: none;
+}
+#fallback { display: none; color: #f3e9d2; }
